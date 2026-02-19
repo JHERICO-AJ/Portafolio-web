@@ -1,0 +1,72 @@
+Registro de uso de IA – Portafolio Web Personal
+
+Durante el desarrollo del Portafolio Web Personal utilicé herramientas de Inteligencia Artificial como apoyo técnico para resolver dudas puntuales, mejorar estructura y aplicar buenas prácticas en Vue 3, HTML y CSS.
+
+A continuación se detallan los principales prompts utilizados:
+
+🧱 1. Estructura y Organización
+
+"Cómo estructurar un portafolio web usando Vue 3 separando cada sección en componentes."
+
+Motivo:
+Definir una arquitectura limpia basada en componentes reutilizables.
+
+"Cómo organizar las carpetas en un proyecto Vue (views y components)."
+
+Motivo:
+Aplicar buenas prácticas en la estructura del proyecto.
+
+⚙️ 2. Reactividad y Renderizado Dinámico
+
+"Cómo usar ref() en Vue 3 para crear datos reactivos."
+
+Motivo:
+Hacer dinámicas las listas de habilidades, herramientas y enlaces de contacto.
+
+"Cómo usar v-for para renderizar listas dinámicamente en Vue."
+
+Motivo:
+Evitar contenido estático y mejorar escalabilidad.
+
+"Cómo usar v-bind para enlazar atributos dinámicos en Vue."
+
+Motivo:
+Vincular dinámicamente URLs, clases y propiedades.
+
+🎨 3. Diseño y Responsive
+
+"Cómo hacer una página responsive usando Tailwind CSS."
+
+Motivo:
+Asegurar correcta visualización en dispositivos móviles y escritorio.
+
+"Cómo usar variables CSS personalizadas para mantener una paleta de colores consistente."
+
+Motivo:
+Mantener coherencia visual en todo el proyecto.
+
+"Cómo crear animaciones simples con CSS sin usar librerías externas."
+
+Motivo:
+Agregar dinamismo visual manteniendo rendimiento.
+
+🧩 4. Optimización
+
+"Cómo dividir un componente grande en componentes más pequeños en Vue."
+
+Motivo:
+Mejorar organización, mantenimiento y reutilización de código.
+
+🔎 Declaración Final
+
+La IA fue utilizada como herramienta de apoyo técnico para:
+
+Resolver dudas específicas
+
+Optimizar código
+
+Aplicar buenas prácticas
+
+Mejorar diseño y organización
+
+La estructura general del proyecto, decisiones de diseño, separación de componentes y lógica implementada fueron desarrolladas y comprendidas por mí.

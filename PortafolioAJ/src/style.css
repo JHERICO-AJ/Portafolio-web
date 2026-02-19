@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* ============================= */
+/* 🎨 IDENTIDAD VISUAL */
+/* ============================= */
+
+:root {
+  --color-bg: #0B0B0B;
+  --color-white: #F5F5F5;
+  --color-red: #E10600;
+  --color-yellow: #C6A75E;
+}
+
+/* ============================= */
+/* 🌍 BASE GLOBAL */
+/* ============================= */
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-white);
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ============================= */
+/* 🔠 TIPOGRAFÍA */
+/* ============================= */
+
+.font-title {
+  font-family: 'Silkscreen', cursive;
+}
